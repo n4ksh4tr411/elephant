@@ -1,0 +1,321 @@
+/* ===== GLOBAL STYLES ===== */
+body {
+  font-family: Arial, Helvetica, sans-serif, ;/* Main font for the website */
+  line-height: 1.6; /* Space between lines of text */
+  color: black; /* Default text colour */
+  margin: 0; /* Removes default browser margin */
+}
+ /* Reusable container to keep content centered and not too wide */
+.container {
+  width: 90%; /* Takes 90% of the screen width */
+  max-width: 1100px; /* Maximum width limit */
+  margin: 0 auto; /* Centers the container */
+}
+
+/* Centers the container */
+.menu-container {
+  background: rgba(0, 0, 0, 0.6); /* dark transparent background */
+  color: white; /* Text colour */
+  padding: 20px; /* Space inside the box */
+  max-width: 700px; /* Limits width */
+  border-radius: 10px; /* Rounded corners */
+  margin: 0 auto; /* centers the container*/
+}
+/* About section container styling */
+.about-container {
+  background: rgba(0, 0, 0, 0.6); /* dark transparent background */
+  color: white; /* Text colour */
+  padding: 20px; /* Limits width */
+  max-width: 700px; /* Rounded corners */
+  border-radius: 10px; /* Rounded corners */
+  margin: 0 auto; /* centers horizontally */
+}
+ 
+.Elephant1-container {
+  background: rgba(0, 0, 0, 0.6); /* dark transparent background */
+  color: white; /* Text colour */
+  padding: 20px; /* Limits width */
+  max-width: 700px; /* Rounded corners */
+  border-radius: 10px; /* Rounded corners */
+  margin: 0 auto; /* centers horizontally */
+}
+
+.funfact-container {
+  background: rgba(0, 0, 0, 0.6); /* dark transparent background */
+  color: white; /* Text colour */
+  padding: 20px; /* Limits width */
+  max-width: 700px; /* Rounded corners */
+  border-radius: 10px; /* Rounded corners */
+  margin: 0 auto; /* centers horizontally */
+}
+
+.gif-container {
+  background: rgba(0, 0, 0, 0.6); /* dark transparent background */
+  color: white; /* Text colour */
+  padding: 20px; /* Limits width */
+  max-width: 700px; /* Rounded corners */
+  border-radius: 10px; /* Rounded corners */
+  margin: 0 auto; /* centers horizontally */
+}
+
+.video1-container {
+  background: rgba(0, 0, 0, 0.6); /* dark transparent background */
+  color: white; /* Text colour */
+  padding: 20px; /* Limits width */
+  max-width: 700px; /* Rounded corners */
+  border-radius: 10px; /* Rounded corners */
+  margin: 0 auto; /* centers horizontally */
+}
+
+.ytlink-container {
+  background: rgba(0, 0, 0, 0.6); /* dark transparent background */
+  color: white; /* Text colour */
+  padding: 20px; /* Limits width */
+  max-width: 700px; /* Rounded corners */
+  border-radius: 10px; /* Rounded corners */
+  margin: 0 auto; /* centers horizontally */
+}
+
+.link-container {
+  background: rgba(0, 0, 0, 0.6); /* dark transparent background */
+  color: white; /* Text colour */
+  padding: 20px; /* Limits width */
+  max-width: 700px; /* Rounded corners */
+  border-radius: 10px; /* Rounded corners */
+  margin: 0 auto; /* centers horizontally */
+}
+
+.voice-container {
+  background: rgba(0, 0, 0, 0.6); /* dark transparent background */
+  color: white; /* Text colour */
+  padding: 20px; /* Limits width */
+  max-width: 700px; /* Rounded corners */
+  border-radius: 10px; /* Rounded corners */
+  margin: 0 auto; /* centers horizontally */
+}
+
+.contact-container {
+  background: rgba(0, 0, 0, 0.6); /* dark transparent background */
+  color: white; /* Text colour */
+  padding: 20px; /* Limits width */
+  max-width: 700px; /* Rounded corners */
+  border-radius: 10px; /* Rounded corners */
+  margin: 0 auto; /* centers horizontally */
+}
+
+/* ===== HEADER & NAVIGATION ===== */
+/* Header bar at the top of the website */
+.site-header {
+  background-color: #57504F; /* Dark brown background */
+  color: whitesmoke; /* Light brown text */
+  padding: 15px 0; /* Space above and below */
+}
+ 
+ /* Aligns logo on the left and navigation on the right */
+.site-header .container {
+  display: flex; /* Uses flexbox layout */
+  align-items: center;  /* Vertically aligns items */            
+  justify-content: space-between; /* Pushes logo left and nav right */ 
+}
+ 
+/* Logo */
+.logo img {
+  display: block; /* Removes extra spacing */               
+  height: 100px; /* Sets logo height */
+  width: auto; /* Keeps proportions correct */
+}
+ 
+.logo a {
+  display: block;
+  text-decoration: none; /* Removes underline */
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: whitesmoke;
+}
+ 
+/* ===== NAVIGATION ===== */
+.site-nav ul {
+  list-style: none; /* Removes bullet points */
+  display: flex; /* Makes links appear in a row */
+  gap: 20px; /* Space between links */
+  margin: 0;
+  padding: 0;
+  align-items: center;
+}
+ 
+.site-nav a {
+  font-family: 'Bebas Neue', sans-serif; /* Custom Font */
+  font-size: 30px; 
+  color: whitesmoke;
+  text-decoration: none;
+  font-weight: 1000;
+  padding: 5px 0;
+  border-bottom: 2px solid transparent;
+}
+ 
+/* Hover effect */
+.site-nav a:hover {
+  border-bottom-color: white;
+}
+ 
+/* ===== FOOTER ===== */
+.site-footer {
+  background-color: #57504F;
+  color: #fffaed;
+  text-align: center;
+  padding: 10px 0;
+  font-size: 0.9rem;
+}
+/* Makes the page take full height */
+html, body {
+  height: 120%;
+  margin: 0;
+}
+/* Uses flexbox to keep footer at the bottom */ 
+body {
+  display: flex;
+  flex-direction: column;
+}
+/* Main content grows to push footer down */ 
+main {
+  flex: 1;
+}
+ 
+/* BACKGROUND COLOUR */
+/* Background colour for the whole page */
+body {
+  background-color: #57504F;
+}
+ 
+/* The title for the website */
+h1 {
+  font-family: 'Bebas Neue', sans-serif; /* Set Bebas Neue */
+  font-size: 50px; /* adjust as needed */
+  color: whitesmoke; /* or any color you like */
+  margin: 0; /* remove default h1 margin */
+  vertical-align: middle; /* aligns vertically with logo */
+}
+/* Main page titles */
+h2 {
+  font-family: 'Bebas Neue', sans-serif; /* Set Bebas Neue */
+  font-size: 100px; /* adjust as needed */
+  color: #57504F; /* or any color you like */
+  margin: 0; /* remove default h1 margin */
+  text-align: center; /* Centers the text inside that width */}
+  
+/* Sub-headings */
+h3 {
+  font-family: 'Bebas Neue', sans-serif; /* Set Bebas Neue */
+  font-size: 45px; /* adjust as needed */
+  color: whitesmoke; /* or any color you like */
+  margin: 0; /* remove default h1 margin */
+  display: inline-block; /* keep it inline with logo */
+  vertical-align: middle; /* aligns vertically with logo */
+}
+/* Smaller heading style */
+h4 {
+font-family: 'Georgia', sans-serif; /* Set Bebas Neue */
+  font-size: 30px; /* adjust as needed */
+  color: whitesmoke; /* or any color you like */
+  margin: 0; /* remove default h1 margin */
+  display: inline-block; /* keep it inline with logo */
+  text-align: left; /* Centers the text inside that width */}
+/* Even smaller heading style */ 
+h5 {
+font-family: 'Georgia', sans-serif; /* Set Bebas Neue */
+  font-size: 20px; /* adjust as needed */
+  color: whitesmoke; /* or any color you like */
+  margin: 0; /* remove default h1 margin */
+  display: inline-block; /* keep it inline with logo */
+  text-align: left; /* Centers the text inside that width */}
+
+/* Paragraph text styling */
+p {
+font-family: 'Bebas Neue', sans-serif; /* Set Bebas Neue */
+  font-size: 20px; /* adjust as needed */
+  color: whitesmoke; /* or any color you like */
+  margin: 0; /* remove default h1 margin */
+  display: inline-block; /* keep it inline with logo */
+  text-align: left; /* Centers the text inside that width */}
+
+  /* ===== FOOTER LAYOUT ===== */
+/* Footer related work */
+.footer-container {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 40px;
+}
+ 
+ 
+/* This styles the container for the copyright */
+.footer-bottom {
+    width: 100%;             /* Ensures it takes up the whole bottom row */
+    text-align: center;      /* Centers the text horizontally */
+    margin-top: 40px;        /* Adds space between the columns and the bottom text */
+    padding-top: 20px;       /* Adds space inside the bar */
+    border-top: 1px solid rgba(255, 255, 255, 0.1); /* Adds that subtle divider line */
+}
+ 
+/* This styles the text itself */
+.footer-bottom p {
+    color: 0062ff(0 100% 0%);          /* Changes the writing to white */
+    font-size: 0.9rem;       /* Adjusts size to be readable but subtle */
+    margin: 0;               /* Removes any extra default spacing */
+}
+ 
+/* Keeps the footer to the bottom */
+html, body {
+  height: 100%;
+  margin: 0;
+}
+ 
+body {
+  display: flex;
+  flex-direction: column;
+}
+ 
+main {
+  flex: 1;
+}
+
+/* General body styling */
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #4D4037; /* A light grey for other pages */
+    font-family: Arial, sans-serif;
+}
+/* Centers content inside container */
+body.container{ 
+  text-align: center;
+}
+ 
+/* ===== HOME PAGE BACKGROUND ===== */
+/* This ONLY applies to the page with class="home-page" */
+body.home-page {
+    background-image: url('images/elephantbg.jpg');
+    
+    background-size: cover;
+    
+ 
+    background-position: center center;
+    
+    /* 4. 'fixed' keeps the image from scrolling away */
+    background-attachment: fixed;
+    
+    /* 5. Prevents the image from repeating */
+    background-repeat: no-repeat;
+    
+    /* Remove any default margin that causes white/blue gaps */
+    margin: 0;
+    padding: 0;
+}
+ 
+
+ 
+
+ 
+ 
+ 

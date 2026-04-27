@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<!--
+<!DOCTYPE html> tells the browser this is an HTML5 document.
+-->
+ 
+<html lang="en">
+<!--
+    The <html> tag wraps all the content on your page.
+    lang="en" means the language is English (good for accessibility and SEO).
+  -->
+<head>
+<!--
+    The <head> contains information *about* the page, not what you see on it.
+  -->
+ 
+  <meta charset="UTF-8">
+<!--
+    This sets the character encoding, so special characters (like é, ü, etc.) display correctly.
+  -->
+ 
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!--
+    This line is VERY important for mobile responsiveness.
+    - width=device-width: sets the page width to the device's screen width.
+    - initial-scale=1.0: sets the initial zoom level.
+  -->
+ <!--
+  The title of the website is called "Capybara Corner"
+  -->
+  <title>Elephant World</title>
+ <link rel="icon" type="images/elephantlogo" href="images/elephantlogo.png">
+<!--
+    This is the title that appears in the browser tab.
+  -->
+ 
+  <link rel="stylesheet" href="style.css">
+<!--
+    This links our external CSS file where we will style the page.
+    Make sure style.css is in the same folder as this HTML file.
+  -->
+</head>
+<body class="home-page">    
+<!--
+    Everything you want to show on the page goes inside <body>.
+  -->
+ 
+  <!-- ===== HEADER WITH LOGO AND MENU===== -->
+<header class="site-header">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap" rel="stylesheet">
+<!--
+<header> usually contains the logo and the main navigation.
+      We give it a class so we can style it in CSS.
+    -->
+ 
+    <div class="container">
+<!--
+        This .container class will be used to center content and control its width.
+      -->
+      <h1>THE ELEPHANT WORLD</h1>
+      <div class="logo">
+<!--
+          This is a CAPYBARA CORNER logo. 
+        -->
+<a href="index.html"><img src="images/elephantlogo.png" width="500"></a>
+</div>                                                          
+ 
+      <!-- ===== NAVIGATION MENU ===== -->
+<nav class="site-nav">
+<!--
+<nav> is used for navigation links.
+        -->
+<ul>
+<!--
+<ul> = unordered list. We often use lists for menus.
+          -->
+ 
+<li><a href="All about elephants.html">ALL ABOUT ELEPHANTS</a></li> <!-- The MENU takes you to the menu webpage using the link-->
+<li><a href="Elephant history.html">ELEPHANT HISTORY</a></li> <!-- The ABOUT US takes you to the about us webpage using the link-->
+<li><a href="HELP OUR ELEPHANTS.html">HELP OUR ELEPHANTS</a></li> <!-- The CAPY MEMBERS takes you to the capymembers webpage using the link -->
+</ul>
+</nav>
+ 
+    </div>
+</header>
+  <!-- ===== MAIN CONTENT OF THE PAGE ===== -->
+<main>
+<!-- 
+<main> wraps the main content of the page.
+    -->
+    <!-- ===== CONTACT SECTION ===== -->
+<section id="contact" class="section">
+<div class="contact-container">
+  <!-- Section heading -->
+<h1>We need your help!</h1>
+<br>
+<h4> Our wonderful elephants are endangered and close to being exinct, As humans we are the main cause of their damange. It is beneficial we help them</h4>
+<br>
+<h1>Elephant Protection Resources</h1>
+    <ul class="links-list">
+        <li><a href="https://www.elephantprotectioninitiative.org/" target="_blank">Elephant Protection Initiative</a></li>
+        <li><a href="https://savetheelephants.org/our-work/impact/collaboration/elephant-crisis-fund/" target="_blank">Elephant Crisis Fund — Save the Elephants</a></li>
+        <li><a href="https://wildnet.org/wildlife-fund/elephant-crisis-fund/" target="_blank">Elephant Crisis Fund — Wildnet</a></li>
+        <li><a href="https://www.africanelephantfund.org/en/home-1" target="_blank">African Elephant Fund</a></li>
+    </ul>
+<!-- The image is centered using CSS style -->
+<img src="images/extinctelephants.jpg" alt="Menu" width="500" height="500" style="display: block; margin-left: auto; margin-right: auto;">
+
+</div>
+
+</section>
+</main>
+ 
+  <!-- ===== FOOTER ===== -->
+<footer class="site-footer">
+  <div class="footer-container">
+     <!--These are the contact details listed for the cafe-->
+    <div class="footer-section contact">
+    </div>
+<!--This the bottom foother showing the copyrights and reservations-->
+<div class="footer-bottom">
+    <p>&copy; 2026 The Elephant World. All rights reserved.</p>
+  </div>
+</footer>
+</body>
+</html>

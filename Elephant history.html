@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<!--
+<!DOCTYPE html> tells the browser this is an HTML5 document.
+-->
+ 
+<html lang="en">
+<!--
+    The <html> tag wraps all the content on your page.
+    lang="en" means the language is English (good for accessibility and SEO).
+  -->
+<head>
+<!--
+    The <head> contains information *about* the page, not what you see on it.
+  -->
+ 
+  <meta charset="UTF-8">
+<!--
+    This sets the character encoding, so special characters (like é, ü, etc.) display correctly.
+  -->
+ 
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!--
+    This line is VERY important for mobile responsiveness.
+    - width=device-width: sets the page width to the device's screen width.
+    - initial-scale=1.0: sets the initial zoom level.
+  -->
+ 
+  <title>Elephant World</title>
+  <link rel="icon" type="images/elephantlogo" href="images/elephantlogo.png">
+<!--
+    This is the title that appears in the browser tab.
+  -->
+ 
+  <link rel="stylesheet" href="style.css">
+<!--
+    This links our external CSS file where we will style the page.
+    Make sure style.css is in the same folder as this HTML file.
+  -->
+</head>
+<body class="home-page">    
+<!--
+    Everything you want to show on the page goes inside <body>.
+  -->
+ 
+  <!-- ===== HEADER WITH LOGO AND MENU ===== -->
+<header class="site-header">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap" rel="stylesheet">
+<!--
+<header> usually contains the logo and the main navigation.
+      We give it a class so we can style it in CSS.
+    -->
+ 
+    <div class="container">
+<!--
+        This .container class will be used to center content and control its width.
+      -->
+ 
+      <h1>All about Elephants</h1>
+      <div class="logo">
+<!--
+          This is a simple text logo. You could replace it with an <img> if you want.
+        -->
+<a href="index.html"><img src="images/elephantlogo.png" width="500"></a>
+</div>                                                          
+ 
+      <!-- ===== NAVIGATION MENU ===== -->
+<nav class="site-nav">
+<!--
+<nav> is used for navigation links.
+        -->
+<ul>
+<!--
+<ul> = unordered list. We often use lists for menus.
+          -->
+ 
+<!--
+            href="#home" links to the section with id="home" (scrolls to it).
+          -->
+<li><a href="All about elephants.html">ALL ABOUT ELEPHANTS</a></li>
+<li><a href="Elephant history.html">ELEPHANT HISTORY</a></li>
+<li><a href="HELP OUR ELEPHANTS.html">HELP OUR ELEPHANTS</a></li>
+</ul>
+</nav>
+    </div>
+</header>
+ 
+  <!-- ===== MAIN CONTENT OF THE PAGE ===== -->
+<main>
+<!-- 
+<main> wraps the main content of the page.
+    -->
+
+    <!-- ===== ABOUT SECTION ===== -->
+<section id="about" class="section">
+
+<div class="about-container">
+  
+<h1>About Us</h1>
+
+<h4>
+The Elephant World is aimed to learn and spread awareness about the elephants of our world.
+</h4>
+</div> <!-- THIS WAS MISSING -->
+<br>
+
+<div class="video1-container">
+  <h4>
+A very informative video to the fun facts about Elephants
+</h4>
+<div class = ytlink-container>
+<video width="660" height="350" controls>
+  <source src="videos/elephantvid.mp4" type="video/mp4">
+ALL about elephants from NATGEO
+</video>
+<br>
+<div class = link-container>
+<h4>
+A very informative video link to the history of Elephants
+</h4>
+<a href="https://www.youtube.com/watch?v=I-JMmQ70SXE" target="_blank">
+The Evolution of the Elephant
+</a>
+<br> 
+</div>
+
+<br>
+
+<div class = "voice-container">
+  <h4>
+A 2 second audio of what an elephant can sound like
+</h4>
+  <audio controls>
+  <source src="images/Elephant 7.mp3" type="audio/mpeg">
+
+</audio>
+</div>
+
+
+
+</section>
+ 
+</main>
+ 
+  <!-- ===== FOOTER ===== -->
+<footer class="site-footer">
+<div class="container">
+  <!-- This container class will be used to center content and control its width for the footer.-->
+    <div class="footer-section contact-info">
+    </div>
+    <br><!-- This is a break that leaves a break between the text to give space-->
+
+    <div class="footer-section map-container">
+      
+    </div>
+
+    <div class="footer-section location-label">
+      
+    
+<div class="footer-bottom">
+   <!--This the bottom foother showing the copyrights and reservations-->
+  <p>&copy; 2026 The Elephant World. All rights reserved.</p>
+</div>
+</footer>
+      
+</body>
+</html>
